@@ -1,0 +1,9 @@
+{
+  "name": "gear-furniture-studio-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud server for GEAR FURNITURE STUDIO (accounts, sync, subscriptions, Gemini AI). No dependencies.",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}
